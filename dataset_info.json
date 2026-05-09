@@ -1,0 +1,37 @@
+{
+  "name": "stem-reasoning-ccbysa-006",
+  "version": "1.0.0",
+  "domain": "stem",
+  "subdomain": "",
+  "total_examples": 1000,
+  "quality": {
+    "mean_score": 4.38,
+    "min_score": 4.34,
+    "max_score": 4.42
+  },
+  "difficulty_distribution": {
+    "advanced": 291,
+    "introductory": 486,
+    "intermediate": 223
+  },
+  "unique_sources": 662,
+  "unique_concepts": 3537,
+  "product_counts": {
+    "instruction_pair": 729,
+    "reasoning_chain": 251,
+    "code_instruction": 20
+  },
+  "format_counts": {
+    "sharegpt": 1000,
+    "alpaca": 1000,
+    "chatml": 1000,
+    "dpo": 266,
+    "raw_reasoning": 830
+  },
+  "source_license_counts": {
+    "cc-by-sa": 1000
+  },
+  "dpo_pairs": 266,
+  "license": "CC-BY-SA-4.0",
+  "generated_at": "2026-04-30T03:24:35.254303+00:00"
+}
